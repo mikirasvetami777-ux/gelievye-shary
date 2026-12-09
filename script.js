@@ -209,11 +209,11 @@ document.querySelectorAll('#catalog .card img.photo').forEach(function (img) {
     if (open) {
       list.hidden = false;
       var h = list.offsetHeight;
-      anim = list.animate({ height: ['0px', h + 'px'], opacity: [0, 1] }, { duration: 250, easing: 'ease' });
+      anim = list.animate({ height: ['0px', h + 'px'], opacity: [0, 1] }, { duration: 400, easing: 'cubic-bezier(0.25, 0.8, 0.25, 1)' });
       anim.onfinish = function () { list.style.overflow = ''; anim = null; };
     } else {
       var h2 = list.offsetHeight;
-      anim = list.animate({ height: [h2 + 'px', '0px'], opacity: [1, 0] }, { duration: 200, easing: 'ease' });
+      anim = list.animate({ height: [h2 + 'px', '0px'], opacity: [1, 0] }, { duration: 300, easing: 'cubic-bezier(0.25, 0.8, 0.25, 1)' });
       anim.onfinish = function () { list.hidden = true; list.style.overflow = ''; anim = null; };
     }
   }
@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', function () {
       d.style.boxSizing = 'border-box';
       if (opening) { d.open = true; }
       var to = opening ? d.scrollHeight : closedH;
-      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: 350, easing: 'ease' });
+      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: 500, easing: 'cubic-bezier(0.25, 0.8, 0.25, 1)' });
       anim.onfinish = function () {
         if (!opening) { d.open = false; }
         d.style.overflow = '';
