@@ -236,3 +236,30 @@ document.querySelectorAll('#reviews img').forEach(function (img) {
     lightbox.hidden = false;
   });
 });
+
+/* Плавное раскрытие вопросов */
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('.faq details').forEach(function (d) {
+    var s = d.querySelector('summary');
+    var anim = null;
+    s.addEventListener('click', function (e) {
+      e.preventDefault();
+      if (anim) anim.cancel();
+      var cs = getComputedStyle(d);
+      var closedH = s.offsetHeight + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      var opening = !d.open;
+      var from = d.offsetHeight;
+      d.style.overflow = 'hidden';
+      d.style.boxSizing = 'border-box';
+      if (opening) { d.open = true; }
+      var to = opening ? d.scrollHeight : closedH;
+      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: 350, easing: 'ease' });
+      anim.onfinish = function () {
+        if (!opening) { d.open = false; }
+        d.style.overflow = '';
+        d.style.boxSizing = '';
+        anim = null;
+      };
+    });
+  });
+});
