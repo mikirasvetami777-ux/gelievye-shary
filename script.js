@@ -268,7 +268,7 @@ document.addEventListener('DOMContentLoaded', function () {
       d.style.boxSizing = 'border-box';
       if (opening) { d.open = true; }
       var to = opening ? d.scrollHeight : closedH;
-      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: 1000, easing: 'cubic-bezier(0.25, 0.8, 0.25, 1)' });
+      anim = d.animate({ height: [from + 'px', to + 'px'] }, { duration: opening ? 1000 : 700, easing: 'cubic-bezier(0.25, 0.8, 0.25, 1)' });
       anim.onfinish = function () {
         if (!opening) { d.open = false; }
         d.style.overflow = '';
