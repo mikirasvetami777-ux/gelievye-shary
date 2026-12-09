@@ -202,7 +202,22 @@ document.querySelectorAll('#catalog .card img.photo').forEach(function (img) {
       li.classList.toggle('active', !!(o && li.textContent === o.textContent));
     });
   }
-  function closeList() { list.hidden = true; wrap.classList.remove('open'); }
+  var anim = null;
+  function slide(open) {
+    if (anim) anim.cancel();
+    list.style.overflow = 'hidden';
+    if (open) {
+      list.hidden = false;
+      var h = list.offsetHeight;
+      anim = list.animate({ height: ['0px', h + 'px'], opacity: [0, 1] }, { duration: 250, easing: 'ease' });
+      anim.onfinish = function () { list.style.overflow = ''; anim = null; };
+    } else {
+      var h2 = list.offsetHeight;
+      anim = list.animate({ height: [h2 + 'px', '0px'], opacity: [1, 0] }, { duration: 200, easing: 'ease' });
+      anim.onfinish = function () { list.hidden = true; list.style.overflow = ''; anim = null; };
+    }
+  }
+  function closeList() { if (!wrap.classList.contains('open')) return; wrap.classList.remove('open'); slide(false); }
   Array.prototype.forEach.call(select.options, function (opt) {
     if (opt.disabled) return;
     var li = document.createElement('li');
@@ -216,9 +231,9 @@ document.querySelectorAll('#catalog .card img.photo').forEach(function (img) {
     list.appendChild(li);
   });
   btn.addEventListener('click', function () {
-    var willOpen = list.hidden;
-    list.hidden = !willOpen;
+    var willOpen = !wrap.classList.contains('open');
     wrap.classList.toggle('open', willOpen);
+    slide(willOpen);
   });
   document.addEventListener('click', function (e) { if (!wrap.contains(e.target)) closeList(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeList(); });
