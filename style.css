@@ -1339,3 +1339,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   .advantages > .container { position: relative; top: 7px; }
 }
+
+/* Телефон: каталог, запас снизу, чтобы последняя карточка не обрезалась */
+@media (max-width: 800px) {
+  #catalog.section { padding-bottom: 70px !important; }
+}
