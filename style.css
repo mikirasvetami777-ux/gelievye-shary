@@ -1195,3 +1195,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (min-width: 801px) {
   .faq details:first-of-type { margin-top: 95px !important; }
 }
+
+/* Частые вопросы: заголовок ниже на 80 px, кнопки на месте (компьютер) */
+@media (min-width: 801px) {
+  #faq h2 { position: relative; top: 80px; }
+}
