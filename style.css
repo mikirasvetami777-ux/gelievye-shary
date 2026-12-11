@@ -1132,3 +1132,6 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 
 /* Контакты: заголовок и кнопки ниже на 40 px, высота блока та же */
 #contacts > .container { margin-top: 0 !important; position: relative; top: 40px; }
+
+/* Контакты: заголовок и кнопки ниже на 47 px, блок выше на столько же */
+#contacts > .container { margin-top: 47px !important; top: 0 !important; }
