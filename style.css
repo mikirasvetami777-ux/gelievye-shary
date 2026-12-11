@@ -1334,3 +1334,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   #contacts h2 { position: relative; top: -82px !important; }
   .faq details { position: relative; top: 14px; }
 }
+
+/* Телефон: содержимое «Преимуществ» (заголовок и карточки) ниже на 7 px */
+@media (max-width: 800px) {
+  .advantages > .container { position: relative; top: 7px; }
+}
