@@ -1322,3 +1322,9 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   #contacts h2 { position: relative; top: -91px !important; }
   .faq details { position: relative; top: 5px; }
 }
+
+/* Телефон: «Контакты» ниже ещё на 6 px, вопросы ниже ещё на 5 px */
+@media (max-width: 800px) {
+  #contacts h2 { position: relative; top: -85px !important; }
+  .faq details { position: relative; top: 10px; }
+}
