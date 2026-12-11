@@ -1294,3 +1294,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   #contacts .contact-buttons { position: relative; top: -85px !important; }
 }
+
+/* Телефон: подвал ниже по высоте на 11 px */
+@media (max-width: 800px) {
+  .footer { padding: 27px 0 26px !important; }
+}
