@@ -1112,3 +1112,10 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   #occasions > .container { max-width: 1300px !important; }
   #occasions .cards { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 40px !important; }
 }
+
+/* Наши работы: блок шире, больше места между фото (только компьютер) */
+@media (min-width: 1000px) {
+  #works > .container { max-width: 1300px !important; }
+  #works .gallery { display: grid !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 40px !important; }
+  #works .gallery img.gallery-item { width: 100% !important; max-width: none !important; }
+}
