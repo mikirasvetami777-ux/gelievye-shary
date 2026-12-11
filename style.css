@@ -1125,3 +1125,7 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   #reviews .gallery { gap: 36px !important; }
   #reviews .gallery img.gallery-item { width: 300px !important; max-width: none !important; }
 }
+
+/* Частые вопросы и Контакты: один общий фон */
+.faq-contacts { background: url('images/bg-delivery.jpg') center / cover no-repeat; }
+.faq-contacts #faq, .faq-contacts #contacts, .faq-contacts #contacts.section-white { background: none !important; }
