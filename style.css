@@ -1316,3 +1316,9 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   .float-btn { bottom: calc(5px + env(safe-area-inset-bottom)) !important; }
 }
+
+/* Телефон: надпись «Контакты» ниже на 6 px, кнопки-вопросы ниже на 5 px */
+@media (max-width: 800px) {
+  #contacts h2 { position: relative; top: -91px !important; }
+  .faq details { position: relative; top: 5px; }
+}
