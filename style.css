@@ -1238,3 +1238,11 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 #contacts > .container { margin-top: 0 !important; position: relative; top: 17px !important; }
 #contacts h2 { position: relative; top: -97px !important; }
 #contacts .contact-buttons { position: relative; top: -42px !important; }
+
+/* Плавный переход от верхнего фото к каталогу (телефон) */
+@media (max-width: 800px) {
+  .hero {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%);
+  }
+}
