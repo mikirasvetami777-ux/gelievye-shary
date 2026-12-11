@@ -1145,3 +1145,13 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 /* Контакты: надпись выше на 90 px, кнопки выше на 38 px */
 #contacts h2 { position: relative; top: -97px; }
 #contacts .contact-buttons { position: relative; top: -42px; }
+
+/* Плавные переходы между всеми блоками (компьютер) */
+@media (min-width: 801px) {
+  section.section:not(#faq):not(#contacts),
+  section.advantages,
+  .faq-contacts {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 70px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 70px), transparent 100%);
+  }
+}
