@@ -1129,3 +1129,6 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 /* Частые вопросы и Контакты: один общий фон */
 .faq-contacts { background: url('images/bg-delivery.jpg') center / cover no-repeat; }
 .faq-contacts #faq, .faq-contacts #contacts, .faq-contacts #contacts.section-white { background: none !important; }
+
+/* Контакты: заголовок и кнопки ниже на 40 px, высота блока та же */
+#contacts > .container { margin-top: 0 !important; position: relative; top: 40px; }
