@@ -1205,3 +1205,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (min-width: 801px) {
   #faq.section { padding-top: 0 !important; margin-top: 0 !important; }
 }
+
+/* Частые вопросы: надпись выше на 55 px (итого ниже исходного на 25 px) */
+@media (min-width: 801px) {
+  #faq h2 { position: relative; top: 25px; }
+}
