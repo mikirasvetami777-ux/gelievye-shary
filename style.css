@@ -1183,3 +1183,10 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, transparent 0%, #000 60px, #000 calc(100% - 70px), transparent 100%) !important;
   }
 }
+
+/* Частые вопросы: кнопки крупнее на 15% (компьютер) */
+@media (min-width: 801px) {
+  .faq { max-width: 920px !important; }
+  .faq details { padding: 21px 28px !important; margin-top: 18px !important; }
+  .faq summary { font-size: 23px !important; }
+}
