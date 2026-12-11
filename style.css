@@ -1282,3 +1282,10 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     padding-bottom: 40px !important;
   }
 }
+
+/* Телефон: общий фон «Частые вопросы» и «Контакты» ниже на 107 px */
+@media (max-width: 800px) {
+  .faq-contacts {
+    background: url('images/bg-delivery.jpg') center 107px / cover no-repeat, url('images/bg-delivery.jpg') center top / cover no-repeat;
+  }
+}
