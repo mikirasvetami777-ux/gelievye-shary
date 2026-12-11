@@ -1170,3 +1170,16 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, transparent 0%, #000 70px, #000 calc(100% - 70px), transparent 100%) !important;
   }
 }
+
+/* Преимущества без растворения, запас снизу 40 px; Праздники растворяются сверху 60 px (компьютер) */
+@media (min-width: 801px) {
+  section.advantages {
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    padding-bottom: 40px !important;
+  }
+  #occasions {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 60px, #000 calc(100% - 70px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 60px, #000 calc(100% - 70px), transparent 100%) !important;
+  }
+}
