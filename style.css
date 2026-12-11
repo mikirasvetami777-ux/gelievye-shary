@@ -1261,3 +1261,24 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 160px), rgba(0,0,0,0.8) calc(100% - 125px), rgba(0,0,0,0.5) calc(100% - 80px), rgba(0,0,0,0.2) calc(100% - 40px), transparent 100%);
   }
 }
+
+/* Телефон: плавные переходы между всеми блоками */
+@media (max-width: 800px) {
+  section.section:not(#faq):not(#contacts) {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%) !important;
+  }
+  #how, #delivery, #order {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 50px, #000 calc(100% - 50px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 50px, #000 calc(100% - 50px), transparent 100%) !important;
+  }
+  #occasions {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 50px, #000 calc(100% - 50px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 50px, #000 calc(100% - 50px), transparent 100%) !important;
+  }
+  section.advantages {
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    padding-bottom: 40px !important;
+  }
+}
