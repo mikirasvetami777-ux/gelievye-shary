@@ -1096,3 +1096,9 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 70px), transparent 100%);
   }
 }
+
+/* Каталог и Преимущества шире (только компьютер) */
+@media (min-width: 801px) {
+  #catalog > .container,
+  .advantages > .container { max-width: 1400px !important; }
+}
