@@ -1088,3 +1088,11 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (min-width: 700px) and (max-width: 1100px) {
   #catalog.section { padding-top: 70px !important; }
 }
+
+/* Плавный переход от верхнего фото к каталогу (компьютер) */
+@media (min-width: 801px) {
+  .hero {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 110px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 110px), transparent 100%);
+  }
+}
