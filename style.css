@@ -1289,3 +1289,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     background: url('images/bg-delivery.jpg') center 107px / cover no-repeat, url('images/bg-delivery.jpg') center top / cover no-repeat;
   }
 }
+
+/* Телефон: кнопки в Контактах выше ещё на 43 px */
+@media (max-width: 800px) {
+  #contacts .contact-buttons { position: relative; top: -85px !important; }
+}
