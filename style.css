@@ -1360,23 +1360,3 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 40px), transparent 100%) !important;
   }
 }
-
-/* Телефон и планшет: каталог плавно проявляется поверх низа верхнего фото */
-@media (max-width: 800px) {
-  .hero {
-    border-bottom: 0 !important;
-    margin-bottom: 0 !important;
-    position: relative !important;
-    z-index: 0 !important;
-    -webkit-mask-image: none !important;
-    mask-image: none !important;
-  }
-  #catalog.section {
-    position: relative !important;
-    z-index: 1 !important;
-    margin-top: -120px !important;
-    padding-top: 150px !important;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 120px, #000 calc(100% - 50px), transparent 100%) !important;
-    mask-image: linear-gradient(to bottom, transparent 0, #000 120px, #000 calc(100% - 50px), transparent 100%) !important;
-  }
-}
