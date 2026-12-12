@@ -1411,3 +1411,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   #catalog.section::before { display: none !important; }
 }
+
+/* Телефон: меню, нижний отступ как между пунктами */
+@media (max-width: 800px) {
+  .nav { padding-bottom: 12px !important; }
+}
