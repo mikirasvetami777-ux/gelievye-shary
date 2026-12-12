@@ -1379,3 +1379,12 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     background-position: center top !important;
   }
 }
+
+/* Телефон: общий фон «Частые вопросы» и «Контакты» как был (сдвиг 107 px) */
+@media (max-width: 600px) {
+  .faq-contacts {
+    background-size: cover, cover !important;
+    background-repeat: no-repeat, no-repeat !important;
+    background-position: center 107px, center top !important;
+  }
+}
