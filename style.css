@@ -1426,3 +1426,11 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   .nav.open { height: auto !important; }
 }
+
+/* Только телефон: первый переход (фото и каталог) ещё мягче, 220 px */
+@media (max-width: 600px) {
+  .hero {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 220px), rgba(0,0,0,0.9) calc(100% - 190px), rgba(0,0,0,0.75) calc(100% - 155px), rgba(0,0,0,0.55) calc(100% - 120px), rgba(0,0,0,0.35) calc(100% - 85px), rgba(0,0,0,0.18) calc(100% - 50px), rgba(0,0,0,0.06) calc(100% - 22px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 220px), rgba(0,0,0,0.9) calc(100% - 190px), rgba(0,0,0,0.75) calc(100% - 155px), rgba(0,0,0,0.55) calc(100% - 120px), rgba(0,0,0,0.35) calc(100% - 85px), rgba(0,0,0,0.18) calc(100% - 50px), rgba(0,0,0,0.06) calc(100% - 22px), transparent 100%) !important;
+  }
+}
