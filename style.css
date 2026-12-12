@@ -1416,3 +1416,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   .nav { padding-bottom: 12px !important; }
 }
+
+/* Телефон: открытое меню растянуто на весь экран вниз */
+@media (max-width: 800px) {
+  .nav.open { height: calc(100vh - 64px) !important; height: calc(100dvh - 64px) !important; }
+}
