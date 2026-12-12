@@ -1344,3 +1344,11 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   #catalog.section { padding-bottom: 70px !important; }
 }
+
+/* Компьютер: переход от верхнего фото к каталогу короче, 50 px */
+@media (min-width: 801px) {
+  .hero {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%) !important;
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 50px), transparent 100%) !important;
+  }
+}
