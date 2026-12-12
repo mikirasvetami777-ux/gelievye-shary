@@ -1360,3 +1360,13 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 40px), transparent 100%) !important;
   }
 }
+
+/* Только телефон: фон каталога по ширине экрана, без сильного увеличения */
+@media (max-width: 600px) {
+  #catalog {
+    background-image: url('images/bg-catalog.jpg') !important;
+    background-size: 100% auto !important;
+    background-repeat: repeat-y !important;
+    background-position: center top !important;
+  }
+}
