@@ -307,7 +307,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!window.matchMedia('(max-width: 800px)').matches) { nav.style.removeProperty('height'); return; }
     if (nav.classList.contains('open')) {
       nav.style.removeProperty('height');
-      var h = hero.getBoundingClientRect().bottom - nav.getBoundingClientRect().top;
+      var h = hero.getBoundingClientRect().bottom - nav.getBoundingClientRect().top - 80;
       if (h > 0) { nav.style.setProperty('height', Math.max(h, nav.scrollHeight) + 'px', 'important'); }
     } else {
       nav.style.removeProperty('height');
