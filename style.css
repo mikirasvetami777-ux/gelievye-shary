@@ -1449,3 +1449,11 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (min-width: 801px) {
   #delivery.section-white, #delivery { background: url('images/bg-catalog.jpg') center / cover no-repeat !important; }
 }
+
+/* Только компьютер: плавный переход между Доставкой и Частыми вопросами */
+@media (min-width: 801px) {
+  .faq-contacts {
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 70px, #000 100%) !important;
+    mask-image: linear-gradient(to bottom, transparent 0%, #000 70px, #000 100%) !important;
+  }
+}
