@@ -278,3 +278,22 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+/* Телефон: открытое меню доходит до нижнего края главного экрана */
+document.addEventListener('DOMContentLoaded', function () {
+  var nav = document.getElementById('nav');
+  var hero = document.querySelector('.hero');
+  var header = document.querySelector('.site-header');
+  if (!nav || !hero || !header) return;
+  function fit() {
+    if (!window.matchMedia('(max-width: 800px)').matches) { nav.style.removeProperty('height'); return; }
+    if (nav.classList.contains('open')) {
+      var h = hero.offsetTop + hero.offsetHeight - header.offsetHeight;
+      nav.style.setProperty('height', Math.max(h, nav.scrollHeight) + 'px', 'important');
+    } else {
+      nav.style.removeProperty('height');
+    }
+  }
+  new MutationObserver(fit).observe(nav, { attributes: true, attributeFilter: ['class'] });
+  window.addEventListener('resize', fit);
+});
