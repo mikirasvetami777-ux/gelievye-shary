@@ -1397,3 +1397,12 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   section.advantages, #reviews, #delivery, #order { background: url("images/mobile-4.jpg") center top / cover no-repeat !important; }
   .faq-contacts { background: url("images/bg-contacts-mobile.jpg") center top / cover no-repeat !important; }
 }
+
+/* Только телефон: новые фоны по ширине экрана, повтор вниз (без растягивания) */
+@media (max-width: 600px) {
+  #catalog, #works, #occasions, #how, #delivery, #order, #reviews, section.advantages {
+    background-size: 100% auto !important;
+    background-repeat: repeat-y !important;
+    background-position: center top !important;
+  }
+}
