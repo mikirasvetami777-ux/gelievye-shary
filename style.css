@@ -1362,7 +1362,7 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 }
 
 /* Только телефон: фон каталога по ширине экрана, без сильного увеличения */
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
   #catalog {
     background-image: url('images/bg-catalog.jpg') !important;
     background-size: 100% auto !important;
@@ -1372,7 +1372,7 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 }
 
 /* Только телефон: все фоны по ширине экрана, без сильного увеличения */
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
   #catalog, #works, #occasions, #how, #delivery, #order, #reviews, section.advantages, .faq-contacts {
     background-size: 100% auto !important;
     background-repeat: repeat-y !important;
@@ -1381,7 +1381,7 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 }
 
 /* Телефон: общий фон «Частые вопросы» и «Контакты» как был (сдвиг 107 px) */
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
   .faq-contacts {
     background-size: cover, cover !important;
     background-repeat: no-repeat, no-repeat !important;
@@ -1390,16 +1390,16 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 }
 
 /* Только телефон: новые вертикальные фоны */
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
   #catalog, #works { background: url("images/mobile-1.jpg") center top / cover no-repeat !important; }
   #occasions { background: url("images/mobile-2.jpg") center top / cover no-repeat !important; }
   #how { background: url("images/mobile-3.jpg") center top / cover no-repeat !important; }
-  section.advantages, #reviews, #delivery, #order { background: url("images/mobile-4.jpg") center top / cover no-repeat !important; }
+  section.advantages, #reviews, .why-us, #occasions + .section, #delivery, #order { background: url("images/mobile-4.jpg") center top / cover no-repeat !important; }
   .faq-contacts { background: url("images/bg-contacts-mobile.jpg") center top / cover no-repeat !important; }
 }
 
 /* Только телефон: новые фоны по ширине экрана, повтор вниз (без растягивания) */
-@media (max-width: 600px) {
+@media (max-width: 1100px) {
   #catalog, #works, #occasions, #how, #delivery, #order, #reviews, section.advantages {
     background-size: 100% auto !important;
     background-repeat: repeat-y !important;
@@ -1456,4 +1456,73 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 70px, #000 100%) !important;
     mask-image: linear-gradient(to bottom, transparent 0%, #000 70px, #000 100%) !important;
   }
+}
+
+
+@media (max-width: 800px) {
+  #delivery.section-white, #delivery { background: url("images/bg-catalog.jpg") center top / 100% auto repeat-y !important; }
+}
+
+/* Телефон: меньше места над заголовком «Наши работы» */
+@media (max-width: 800px) {
+  #works.section { padding-top: 20px !important; }
+}
+
+/* Телефон: подпись «Нам доверяют» выше на 7 px */
+@media (max-width: 699px) {
+  #reviews .lead { position: relative !important; top: -7px !important; }
+}
+
+
+/* Телефон: верхний отступ у «Частых вопросов» 25 px */
+@media (max-width: 800px) {
+  #faq.section { padding-top: 25px !important; margin-top: 0 !important; }
+}
+
+/* Телефон: сглаживание границ, сверху и снизу по 17 px */
+@media (max-width: 800px) {
+  .advantages, #occasions, .why-us, #order, #works, #how, #reviews, #delivery, #faq { position: relative; }
+  #occasions::before, .why-us::before, #order::before, #works::before, #how::before, #reviews::before, #delivery::before, #faq::before {
+    content: ""; position: absolute; top: 0; left: 0; right: 0; height: 17px;
+    background: linear-gradient(to bottom, rgba(255, 235, 247, 0.75), rgba(255, 235, 247, 0));
+    pointer-events: none; z-index: 0;
+  }
+  .advantages::after, #occasions::after, .why-us::after, #order::after, #works::after, #how::after, #reviews::after, #delivery::after {
+    content: ""; position: absolute; bottom: 0; left: 0; right: 0; height: 17px;
+    background: linear-gradient(to top, rgba(255, 235, 247, 0.75), rgba(255, 235, 247, 0));
+    pointer-events: none; z-index: 0;
+  }
+}
+
+
+/* Телефон: «Отзывы» нижние отступы убраны, слово «Доставка» ниже на 15 px */
+@media (max-width: 800px) {
+  #reviews .gallery { padding-bottom: 0 !important; }
+  #delivery h2 { position: relative; top: 15px; }
+}
+
+
+/* Телефон: «Преимущества» как «Каталог», «Почему заказывают у нас» в одну строку */
+@media (max-width: 800px) {
+  .advantages h2 { font-size: 38px !important; }
+  #occasions + .section h2 {
+    font-size: min(38px, 7.5vw) !important;
+    white-space: nowrap !important;
+    word-spacing: 0 !important;
+  }
+}
+
+
+
+
+
+/* Планшет: заголовок «Каталог» выше на 17 px и больше на 10 процентов */
+@media (min-width: 700px) and (max-width: 1100px) {
+  #catalog h2 { position: relative; top: -17px; transform: scale(1.1); }
+}
+
+/* Планшет: кнопка «Заказать шары» ниже на 47 px (отступом, высота экрана та же) */
+@media (min-width: 700px) and (max-width: 1100px) {
+  .hero .btn { margin-top: 47px; }
+  .hero { padding-bottom: 43px; }
 }
