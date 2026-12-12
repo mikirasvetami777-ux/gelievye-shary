@@ -1406,3 +1406,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
     background-position: center top !important;
   }
 }
+
+/* Телефон: убрана тёмная полоса над каталогом, переход мягче */
+@media (max-width: 800px) {
+  #catalog.section::before { display: none !important; }
+}
