@@ -1421,3 +1421,8 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 800px) {
   .nav.open { height: calc(100vh - 64px) !important; height: calc(100dvh - 64px) !important; }
 }
+
+/* Телефон: убрано «меню на весь экран», высоту задаёт скрипт */
+@media (max-width: 800px) {
+  .nav.open { height: auto !important; }
+}

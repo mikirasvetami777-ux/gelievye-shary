@@ -297,3 +297,22 @@ document.addEventListener('DOMContentLoaded', function () {
   new MutationObserver(fit).observe(nav, { attributes: true, attributeFilter: ['class'] });
   window.addEventListener('resize', fit);
 });
+
+/* Телефон: меню точно до нижнего края главного экрана (уточнённый расчёт) */
+document.addEventListener('DOMContentLoaded', function () {
+  var nav = document.getElementById('nav');
+  var hero = document.querySelector('.hero');
+  if (!nav || !hero) return;
+  function fit2() {
+    if (!window.matchMedia('(max-width: 800px)').matches) { nav.style.removeProperty('height'); return; }
+    if (nav.classList.contains('open')) {
+      nav.style.removeProperty('height');
+      var h = hero.getBoundingClientRect().bottom - nav.getBoundingClientRect().top;
+      if (h > 0) { nav.style.setProperty('height', Math.max(h, nav.scrollHeight) + 'px', 'important'); }
+    } else {
+      nav.style.removeProperty('height');
+    }
+  }
+  new MutationObserver(fit2).observe(nav, { attributes: true, attributeFilter: ['class'] });
+  window.addEventListener('resize', fit2);
+});
