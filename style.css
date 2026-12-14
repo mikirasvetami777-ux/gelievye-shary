@@ -1543,3 +1543,7 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   .hero { padding-bottom: 12px !important; }
   #catalog.section { padding-top: 10px !important; }
 }
+
+@media (max-width: 767px) {
+  .hero .btn { background: #e0408f !important; opacity: 1 !important; }
+}
