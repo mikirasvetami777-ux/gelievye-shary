@@ -1526,3 +1526,9 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
   .hero .btn { margin-top: 47px; }
   .hero { padding-bottom: 43px; }
 }
+
+@media (max-width: 767px) {
+  #catalog .cards { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: 12px !important; }
+  #catalog .card img.photo { width: 100% !important; height: auto !important; }
+  #catalog .card h3 { font-size: 15px !important; margin-bottom: 6px !important; }
+}
