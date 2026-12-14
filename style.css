@@ -1547,3 +1547,23 @@ h2, .section h2, #order h2 { font-size: 51px !important; }
 @media (max-width: 767px) {
   .hero .btn { background: #e0408f !important; opacity: 1 !important; }
 }
+
+@media (max-width: 600px) {
+  .hero {
+    position: relative !important;
+    isolation: isolate !important;
+    background: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+  }
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: linear-gradient(rgba(70, 30, 100, 0.5), rgba(70, 30, 100, 0.5)), url('images/hero/hero.jpg') center / cover no-repeat;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 220px), rgba(0,0,0,0.9) calc(100% - 190px), rgba(0,0,0,0.75) calc(100% - 155px), rgba(0,0,0,0.55) calc(100% - 120px), rgba(0,0,0,0.35) calc(100% - 85px), rgba(0,0,0,0.18) calc(100% - 50px), rgba(0,0,0,0.06) calc(100% - 22px), transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 calc(100% - 220px), rgba(0,0,0,0.9) calc(100% - 190px), rgba(0,0,0,0.75) calc(100% - 155px), rgba(0,0,0,0.55) calc(100% - 120px), rgba(0,0,0,0.35) calc(100% - 85px), rgba(0,0,0,0.18) calc(100% - 50px), rgba(0,0,0,0.06) calc(100% - 22px), transparent 100%);
+  }
+}
